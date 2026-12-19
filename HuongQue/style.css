@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 16px;
+    background-color: #F7F3EB;
+    color: #2B211E;
+    font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+h1 {
+    color: #3E2723;
+    border: 1px solid #D7CCC8;
+    padding: 10px 14px;
+    font-family: 'Playfair Display', serif;
+}
+
+nav a {
+    text-decoration: none;
+    color: #3E2723;
+    margin-right: 12px;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    text-decoration: underline;
+    outline: 2px solid #3B6E4C;
+    outline-offset: 2px;
+}
+
+.danh-sach-mon {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.mon {
+    position: relative;
+    width: 220px;
+    padding: 12px;
+    background-color: #FFFDF9;
+    border: 1px solid #E6DDD3;
+    border-radius: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mon:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(62, 39, 35, 0.12);
+}
+
+.danh-sach-mon .mon:first-child::before {
+    content: "Bán chạy";
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: #3B6E4C;
+    color: #FFFFFF;
+    font-size: 12px;
+    padding: 2px 8px;
+    border-radius: 999px;
+}
+
+.mon img {
+    display: block;
+    margin: 0 auto;
+}
+
+button {
+    background-color: #3E2723;
+    color: #FFFFFF;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover,
+button:focus-visible {
+    background-color: #3B6E4C;
+    outline: 2px solid #3E2723;
+    outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+    .mon {
+        width: 100%;
+    }
+}
+
+@media print {
+
+    nav,
+    form {
+        display: none;
+    }
+}
+
+footer {
+    text-align: center;
+}
+
+input,
+textarea,
+button {
+    margin-top: 8px;
+    margin-bottom: 10px;
+    padding: 6px 10px;
+}
+
+button {
+    margin-right: 16px;
+}
+
+textarea {
+    display: block;
+}

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nhà hàng Hương Quê</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Nhà hàng Hương Quê</h1>
+        <img src="images/logo.png" alt="nha-hang-huong-que" width="100px" height="85" />
+        <nav>
+            <a href="#trang-chu">Trang Chủ</a>
+            <a href="#gioi-thieu">Giới thiệu</a>
+            <a href="#thuc-don">Thực đơn</a>
+            <a href="#dat-ban">Đặt bàn</a>
+            <a href="#lien-he">Liên hệ</a>
+        </nav>
+        <section>
+            <h2>Hương vị quê nhà-Trọn vẹn yêu thương</h2>
+        </section>
+    </header>
+    <main>
+        <article>
+            <h3 id="thuc-don">Thực đơn</h3>
+            <div class="danh-sach-mon">
+                <div class="mon">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh9So4QwyEt3Eb7_awMm1NHjjjNrKB1xuL22tMLgumZw&s=10"
+                        alt="pho" width="150" height="150">
+                    <p>Phở bò</p>
+                    <p>Giá 45.000VND</p>
+                    <p>Nước dùng được ninh từ xương bò trong nhiều giờ, mang vị ngọt thanh tự nhiên. Thịt bò mềm thơm,
+                        kết
+                        hợp cùng bánh phở dai mềm và rau thơm tươi ngon.</p>
+                </div>
+                <div class="mon">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm0aPRYo2cpk-CK3zz0uzMysv8uTrzCraKIzJvG549rg&s=10"
+                        alt="cha-gio" width="150" height="150">
+                    <p>Chả giò</p>
+                    <p>Giá:35.000VND</p>
+                    <p>Lớp bánh tráng vàng giòn bao bọc phần nhân thịt và rau củ thơm ngon. Chả giò được chiên nóng
+                        giòn, ăn
+                        kèm rau sống và nước chấm đặc trưng.</p>
+                </div>
+            </div>
+            <div class="danh-sach-mon">
+                <div class="mon">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRON3p8pfA3lZmn6AOMZdy76pUBjxcwOU9IJbElhCsUIw&s=10"
+                        alt="com-tam" width="150" height="150">
+                    <p>Cơm tấm</p>
+                    <p>Giá 40.000VND</p>
+                    <p>Hạt cơm tấm thơm dẻo, ăn kèm sườn nướng vàng óng, trứng ốp la và đồ chua. Thưởng thức cùng nước
+                        mắm
+                        chua ngọt tạo nên hương vị đậm đà khó quên.</p>
+                </div>
+                <div class="mon">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkmhMyiunArVv_BXaI5pNYissZtFlbQ1GHuHtpsgB0_Q&s=10"
+                        alt="ca-kho=to" width="150" height="150">
+                    <p>Cá kho tộ</p>
+                    <p>Giá:65.000VND</p>
+                    <p>Cá được kho trong niêu đất cùng nước màu, tiêu và gia vị truyền thống. Thịt cá mềm chắc, thấm đều
+                        nước kho đậm đà, rất thích hợp khi ăn cùng cơm trắng nóng hổi.</p>
+                </div>
+            </div>
+            <h3 id="dat-ban">Đặt bàn</h3>
+
+            <form>
+                <label for="ho-ten">HỌ VÀ TÊN</label><input type="text" id="ho-ten" name="ho_ten" required
+                    placeholder="Ví dụ:Nguyễn Văn A"><br>
+                <label for="so-dien-thoai">Số điện thoại</label><input type="tel" id="so-dien-thoai"
+                    name="so_dien_thoai" required placeholder="Ví dụ:0123456789"><br>
+                <label for="so-luong">Số người</label><input type="number" id="so-luong" name="so_luong" min="1"
+                    value="1" max="5" required><br>
+                <label for="ngay-dat">Ngày đặt</label><input type="date" id="ngay-dat" name="ngay_dat" required><br>
+                <label for="gio-dat-ban">Giờ đặt bàn:</label>
+                <input type="time" id="gio-dat-ban" name="gio_dat_ban" required><br>
+                <p>Không gian:</p>
+                <input type="radio" id="trong-nha" name="khong_gian" value="trong-nha" required><label
+                    for="trong-nha">Trong
+                    nhà</label>
+                <input type="radio" id="ngoai-troi" name="khong_gian" required value="ngoai-troi"><label
+                    for="ngoai-troi">Ngoài
+                    trời</label><br>
+                <label for="ghi-chu">Ghi chú(nếu có):</label><textarea id="ghi-chu" name="ghi_chu"
+                    maxlength="200"></textarea><br>
+                <button type="submit">Gửi thông tin</button>
+                <button type="reset">Xóa thông tin</button>
+            </form>
+
+        </article>
+    </main>
+    <footer>
+        <p>Địa chỉ nhà hàng:Số 67,đường 123,Thành Phố Hồ Chí Minh</p>
+        <p>Số điện thoại liên hệ:0872436819</p>
+        <p>Email:nhahangso1tgioi@gmail.com</p>
+        <p>© 2026 Nhà hàng Hương Quê. Bảo lưu mọi quyền.</p>
+    </footer>
+</body>
+
+</html>
